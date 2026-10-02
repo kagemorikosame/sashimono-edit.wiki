@@ -21,11 +21,11 @@ Sashimono Edit は Windows 向けの動画編集ソフトです AviUtl のスク
 ## ソフトの中から開く
 
 - 〔ヘルプ〕→〔使い方〕（F1）で、この Wiki を開きます
-- 〔ヘルプ〕→〔不具合・要望を送る〕で、報告の雛形を選ぶ画面を開きます
+- 〔ヘルプ〕→〔不具合・要望を送る〕で、Discussions のカテゴリを選ぶ画面を開きます
 - 〔ヘルプ〕→〔バージョン情報…〕に、版と設定の置き場が出ます
 
 ## 質問・報告
 
-- 使い方の質問や相談は [Discussions](https://github.com/kagemorikosame/sashimono-edit/discussions) へ
-- 不具合と要望は [Issue](https://github.com/kagemorikosame/sashimono-edit/issues/new/choose) へ 雛形の欄を埋めてもらえると、聞き返さずに調べ始められます
+- 不具合・要望・使い方の質問は [Discussions](https://github.com/kagemorikosame/sashimono-edit/discussions/new/choose) へ 「不具合の報告」「互換（AviUtl／YMM4）の報告」「要望」「質問」から選ぶと、版や再現手順の欄が出ます
+- Issue は開発者が直す作業を管理する置き場です Discussions で確かめた報告を、開発者が Issue に起こします
 - 開発に参加するときは [CONTRIBUTING.md](https://github.com/kagemorikosame/sashimono-edit/blob/main/CONTRIBUTING.md) を読んでください

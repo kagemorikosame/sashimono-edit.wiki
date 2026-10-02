@@ -8,4 +8,4 @@
 - [設定](設定)
 - [困ったとき](困ったとき)
 
-[不具合・要望を送る](https://github.com/kagemorikosame/sashimono-edit/issues/new/choose)
+[不具合・要望を送る](https://github.com/kagemorikosame/sashimono-edit/discussions/new/choose)
