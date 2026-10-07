@@ -19,6 +19,8 @@
 - [重い素材を軽く扱う](手順書-重い素材を軽く扱う)
 - [困ったとき](手順書-困ったとき)
 
+[コード署名の方針](コード署名の方針)
+
 [ロードマップ（次の版）](https://github.com/users/kagemorikosame/projects/3)
 
 [不具合・要望を送る](https://github.com/kagemorikosame/sashimono-edit/discussions/new/choose)
