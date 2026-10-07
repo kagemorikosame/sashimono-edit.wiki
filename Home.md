@@ -7,6 +7,8 @@ Sashimono Edit は Windows 向けの動画編集ソフトです AviUtl のスク
 
 いまは **β 版**です 画面や操作が変わることがあります このページの操作は、書いた時点の版で確かめています
 
+**次の版に入る物**: [ロードマップ](https://github.com/users/kagemorikosame/projects/3) で、版ごとの予定と進み具合を見られます
+
 **落とす**: [いちばん新しい版](https://github.com/kagemorikosame/sashimono-edit/releases/latest)の Assets にある `SashimonoEdit-<版>-windows-x64.zip` です 入れ方は [ダウンロードして入れる](手順書-ダウンロードして入れる) を見てください
 
 ## 初めて使うとき
