@@ -7,6 +7,9 @@ Sashimono Edit は Windows 向けの動画編集ソフトです AviUtl のスク
 
 いまは **β 版**です 画面や操作が変わることがあります このページの操作は、書いた時点の版で確かめています
 
+画面は 0.2.9 から英語にも切り替えられます（[画面の言語](画面の言語)） この Wiki は日本語で書いています
+The interface can be switched to English from 0.2.9: see [画面の言語 / Display language](画面の言語) This wiki is written in Japanese, and an English overview is in [README.en.md](https://github.com/kagemorikosame/sashimono-edit/blob/main/README.en.md)
+
 **次の版に入る物**: [ロードマップ](https://github.com/users/kagemorikosame/projects/3) で、版ごとの予定と進み具合を見られます
 
 **落とす**: [いちばん新しい版](https://github.com/kagemorikosame/sashimono-edit/releases/latest)の Assets にある `SashimonoEdit-<版>-windows-x64.zip` です 入れ方は [ダウンロードして入れる](手順書-ダウンロードして入れる) を見てください
@@ -25,6 +28,7 @@ Sashimono Edit は Windows 向けの動画編集ソフトです AviUtl のスク
 | [重い素材を軽く扱う](手順書-重い素材を軽く扱う) | 再生品質・控え・画質を下げる・先読み |
 | [AI に編集を任せる](手順書-AIに編集を任せる) | 頼み文の例 → 途中で出る箱への答え方 → 仕上がりの確かめ方 → 演出の計画を外して付ける |
 | [外の AI から操作する](手順書-外のAIから操作する) | 設定で接続を受け付ける → Claude Code か Codex に繋ぐ → 接続を許す → 繋がらないとき（0.2.8 から） |
+| [HTTP の API から操作する](手順書-HTTPのAPIから操作する) | 設定で受け付ける → 合言葉を写す → PowerShell か TypeScript の SDK から呼ぶ → 繋がらないとき（0.2.9 から） |
 | [困ったとき](手順書-困ったとき) | 自己診断 → 不具合の報告 → 互換性レポートの〔内容をコピー〕 → AI が止まったとき |
 
 ## 目次
@@ -39,6 +43,7 @@ Sashimono Edit は Windows 向けの動画編集ソフトです AviUtl のスク
 | [プリセットとエイリアス](プリセットとエイリアス) | 見た目ひとそろいを保存して選んだクリップすべてへ当てる 見本の絵つきの一覧で整理する |
 | [AI アシスタント](AIアシスタント) | ソフトの中の AI に編集を頼む 始め方・頼み方の例・任せられること・演出の計画・編集の方針の下書き・途中で確かめてくる事・AI へ送る物の下見・できないこと |
 | [コマンドラインで操作する](コマンドラインで操作する) | 画面を出さずに作品を作り・読み込み・編集して保存する `Sashimono-cli.exe` 結果は JSON と終了コード（0.2.8 から） |
+| [画面の言語](画面の言語) | 画面を英語にする・外から足せる言語パックを置く（0.2.9 から） |
 | [設定](設定) | 〔表示〕→〔設定…〕の各項目（退避とバックアップ・吸い付き・プリセットの当て方・AI の上限と送る物など）と、ショートカットの変え方 |
 | [困ったとき](困ったとき) | 互換性レポートの見方・設定や退避の置き場・不具合の報告のしかた |
 
